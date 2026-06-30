@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vervalis — Terms of Service</title>
+  <style>
+    :root {
+      --green: #2D6A4F;
+      --green-soft: #52B788;
+      --bg: #FFFFFF;
+      --text: #1B1B1B;
+      --muted: #6B7280;
+      --line: #E5E7EB;
+      --rule: #1B1B1B;
+      --max: 760px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 56px 24px 96px;
+    }
+
+    /* Top bar */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 48px;
+    }
+    .brand {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--green);
+    }
+    .lang-toggle { display: flex; gap: 4px; }
+    .lang-btn {
+      padding: 5px 14px;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: all 0.15s ease;
+    }
+    .lang-btn:hover { border-color: var(--green-soft); color: var(--green); }
+    .lang-btn.active {
+      background: var(--green);
+      color: #fff;
+      border-color: var(--green);
+    }
+
+    /* Document head */
+    .doc-head { margin-bottom: 44px; }
+    .doc-head h1 {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 10px;
+    }
+    .doc-head .meta {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .doc-head .meta span { color: var(--text); font-weight: 600; }
+
+    .intro {
+      font-size: 16.5px;
+      color: #374151;
+      margin-bottom: 8px;
+    }
+
+    /* Sections */
+    section { margin-top: 40px; }
+    section > h2 {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--green);
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--green);
+      margin-bottom: 18px;
+    }
+    .sub {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 20px 0 6px;
+      color: var(--text);
+    }
+    p { margin-bottom: 14px; color: #374151; }
+    ul { padding-left: 20px; margin-bottom: 14px; }
+    li { margin-bottom: 8px; color: #374151; }
+    strong { color: var(--text); font-weight: 600; }
+    a { color: var(--green); text-decoration: none; border-bottom: 1px solid var(--green-soft); }
+    a:hover { color: var(--green-soft); }
+
+    .note {
+      border-left: 3px solid var(--green);
+      background: #F6FBF8;
+      padding: 12px 16px;
+      margin: 16px 0;
+      font-size: 14.5px;
+      color: #374151;
+    }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .hidden { display: none; }
+
+    @media (max-width: 520px) {
+      .wrap { padding: 36px 18px 72px; }
+      .doc-head h1 { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">VERVALIS</div>
+    <div class="lang-toggle">
+      <button class="lang-btn active" onclick="switchLang('en')" id="btn-en">EN</button>
+      <button class="lang-btn" onclick="switchLang('tr')" id="btn-tr">TR</button>
+    </div>
+  </div>
+
+  <!-- ==================== ENGLISH ==================== -->
+  <div id="lang-en">
+
+    <div class="doc-head">
+      <h1>Terms of Service</h1>
+      <p class="meta">Last updated: <span>June 30, 2026</span></p>
+    </div>
+
+    <p class="intro">
+      These Terms of Service ("Terms") govern your access to and use of the Vervalis mobile application and
+      related services (the "App"). The App is operated by the developer of Vervalis, based in Türkiye
+      ("Vervalis", "we", "our", or "us"). By downloading, accessing, or using the App, you agree to be bound
+      by these Terms. If you do not agree, do not use the App.
+    </p>
+
+    <section>
+      <h2>1. Eligibility</h2>
+      <p>
+        You must be at least 13 years old to use the App. If you are under the age of majority in your
+        jurisdiction, you may use the App only with the involvement and consent of a parent or legal guardian.
+        By using the App, you represent that you meet these requirements.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Your Account</h2>
+      <ul>
+        <li>You are responsible for the accuracy of the information you provide and for keeping your account credentials secure.</li>
+        <li>You are responsible for all activity that occurs under your account.</li>
+        <li>You may delete your account at any time from within the App. We may suspend or terminate accounts that violate these Terms.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. License to Use the App</h2>
+      <p>
+        Subject to these Terms, we grant you a limited, personal, non-exclusive, non-transferable, revocable
+        license to download and use the App on a device you own or control, for your own personal,
+        non-commercial use. You may not:
+      </p>
+      <ul>
+        <li>copy, modify, distribute, sell, or lease any part of the App;</li>
+        <li>reverse engineer, decompile, or attempt to extract the source code of the App, except where permitted by law;</li>
+        <li>use the App in any unlawful manner or to infringe the rights of others;</li>
+        <li>interfere with, disrupt, or attempt to gain unauthorized access to the App or its systems.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Subscriptions, Billing &amp; Renewal</h2>
+      <p>
+        The App offers optional paid subscriptions ("Vervalis Pro") that unlock additional features and usage
+        credits. The following terms apply to all subscriptions:
+      </p>
+      <ul>
+        <li><strong>Billing.</strong> Payment is charged to your Apple App Store or Google Play account at confirmation of purchase.</li>
+        <li><strong>Auto-renewal.</strong> Subscriptions renew automatically for the same period and at the same price unless you cancel at least 24 hours before the end of the current period.</li>
+        <li><strong>Managing &amp; canceling.</strong> You can manage or cancel your subscription at any time in your App Store or Google Play account settings. Cancellation takes effect at the end of the current billing period.</li>
+        <li><strong>Free trials.</strong> If a free trial is offered, any unused portion is forfeited when you purchase a subscription. A free trial converts to a paid subscription unless canceled before it ends. Free trials are limited to one per user as determined by the relevant app store.</li>
+        <li><strong>Price changes.</strong> We may change subscription prices; changes apply to future billing periods and, where required, will be notified to you in advance.</li>
+        <li><strong>Refunds.</strong> Purchases are handled by the app stores. Refunds, where available, are subject to the policies of the Apple App Store or Google Play and to applicable law. We do not separately process payments and generally cannot issue refunds directly.</li>
+      </ul>
+      <div class="note">
+        Usage credits granted with a plan reset on a recurring cycle and do not carry over between periods unless
+        we state otherwise. Credits have no monetary value and are not redeemable for cash.
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Plant Guidance &amp; AI Features — Disclaimer</h2>
+      <p>
+        Vervalis provides plant identification, health diagnosis, care schedules, and AI-generated guidance for
+        <strong>informational purposes only</strong>. These features rely on automated models and may be
+        inaccurate or incomplete.
+      </p>
+      <ul>
+        <li>Plant identification and disease/pest detection are estimates and should not be relied upon as definitive.</li>
+        <li>Guidance is not professional horticultural, agricultural, veterinary, medical, or safety advice.</li>
+        <li>Do not consume any plant, fruit, or product, and do not apply any treatment or chemical, based solely on information from the App. Many plants are toxic to humans or animals. Always verify independently and consult a qualified professional where appropriate.</li>
+      </ul>
+      <p>You use plant guidance at your own risk and are solely responsible for the care and handling of your plants.</p>
+    </section>
+
+    <section>
+      <h2>6. Your Content</h2>
+      <p>
+        You retain ownership of the photos, notes, and other content you submit to the App ("Your Content").
+        By submitting Your Content, you grant us a limited license to host, store, process, and transmit it
+        solely to operate and provide the App's features to you — including sending photos and messages to our
+        service providers for processing as described in our
+        <a href="privacy-policy.html">Privacy Policy</a>. You are responsible for ensuring you have the right to
+        submit Your Content and that it does not violate any law or third-party right.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Acceptable Use</h2>
+      <p>You agree not to use the App to:</p>
+      <ul>
+        <li>upload content that is unlawful, harmful, or infringing;</li>
+        <li>attempt to circumvent usage limits, credit systems, or security measures;</li>
+        <li>scrape, harvest, or bulk-extract data from the App;</li>
+        <li>use the App in a way that could damage, disable, or impair our systems or interfere with other users.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>8. Intellectual Property</h2>
+      <p>
+        The App, including its software, design, text, graphics, logos, and the "Vervalis" name and brand, is
+        owned by us or our licensors and is protected by intellectual property laws. Except for the limited
+        license granted above, these Terms do not transfer any rights to you.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Third-Party Services</h2>
+      <p>
+        The App relies on third-party services (including app stores, cloud, AI, and subscription providers) to
+        function. Your use of those services may be subject to their own terms and policies. We are not
+        responsible for third-party services and do not control them.
+      </p>
+    </section>
+
+    <section>
+      <h2>10. Disclaimers</h2>
+      <p>
+        The App is provided on an <strong>"as is"</strong> and <strong>"as available"</strong> basis, without
+        warranties of any kind, whether express or implied, including warranties of merchantability, fitness for
+        a particular purpose, accuracy, and non-infringement. We do not warrant that the App will be
+        uninterrupted, error-free, or that results obtained from it will be accurate or reliable.
+      </p>
+    </section>
+
+    <section>
+      <h2>11. Limitation of Liability</h2>
+      <p>
+        To the maximum extent permitted by law, Vervalis and its developer will not be liable for any indirect,
+        incidental, special, consequential, or punitive damages, or for any loss of data, plants, profits, or
+        goodwill, arising out of or related to your use of the App. To the extent liability cannot be excluded,
+        our total liability is limited to the amount you paid us for the App in the twelve months before the
+        event giving rise to the claim. Nothing in these Terms limits liability that cannot be limited under
+        applicable law.
+      </p>
+    </section>
+
+    <section>
+      <h2>12. Termination</h2>
+      <p>
+        You may stop using the App and delete your account at any time. We may suspend or terminate your access
+        if you breach these Terms or if necessary to protect the App or other users. Provisions that by their
+        nature should survive termination (including intellectual property, disclaimers, and limitation of
+        liability) will survive.
+      </p>
+    </section>
+
+    <section>
+      <h2>13. Changes to the App and These Terms</h2>
+      <p>
+        We may modify or discontinue features of the App, and we may update these Terms from time to time.
+        Material changes will be communicated within the App or by updating the date above. Your continued use of
+        the App after an update constitutes acceptance of the revised Terms.
+      </p>
+    </section>
+
+    <section>
+      <h2>14. Governing Law</h2>
+      <p>
+        These Terms are governed by the laws of the Republic of Türkiye, without regard to conflict-of-law
+        principles. Mandatory consumer protections in your country of residence continue to apply.
+      </p>
+    </section>
+
+    <section>
+      <h2>15. Apple App Store</h2>
+      <p>
+        If you obtained the App from the Apple App Store, you acknowledge that these Terms are between you and
+        Vervalis only, not Apple, and that Apple is not responsible for the App or its content. Apple has no
+        obligation to provide maintenance or support for the App. In the event of any failure of the App to
+        conform to any applicable warranty, you may notify Apple, and Apple may refund the purchase price (if
+        any); to the maximum extent permitted by law, Apple has no other warranty obligation. Apple and its
+        subsidiaries are third-party beneficiaries of these Terms and may enforce them against you. You represent
+        that you are not located in a country subject to a U.S. Government embargo and are not on any U.S.
+        Government restricted-parties list.
+      </p>
+    </section>
+
+    <section>
+      <h2>16. Contact</h2>
+      <p>
+        For any question about these Terms, contact us at
+        <a href="mailto:legal@vervalis.com.tr">legal@vervalis.com.tr</a>.
+      </p>
+    </section>
+
+  </div>
+
+  <!-- ==================== TURKISH ==================== -->
+  <div id="lang-tr" class="hidden">
+
+    <div class="doc-head">
+      <h1>Hizmet Şartları</h1>
+      <p class="meta">Son güncelleme: <span>30 Haziran 2026</span></p>
+    </div>
+
+    <p class="intro">
+      Bu Hizmet Şartları ("Şartlar"), Vervalis mobil uygulamasına ve ilgili hizmetlere ("Uygulama") erişiminizi
+      ve bunları kullanımınızı düzenler. Uygulama, Türkiye merkezli Vervalis geliştiricisi ("Vervalis", "biz")
+      tarafından işletilir. Uygulamayı indirerek, erişerek veya kullanarak bu Şartları kabul etmiş olursunuz.
+      Kabul etmiyorsanız Uygulamayı kullanmayın.
+    </p>
+
+    <section>
+      <h2>1. Uygunluk</h2>
+      <p>
+        Uygulamayı kullanabilmek için en az 13 yaşında olmalısınız. Bulunduğunuz ülkede reşit değilseniz,
+        Uygulamayı yalnızca bir ebeveyn veya yasal vasinin katılımı ve onayı ile kullanabilirsiniz. Uygulamayı
+        kullanarak bu koşulları karşıladığınızı beyan edersiniz.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Hesabınız</h2>
+      <ul>
+        <li>Sağladığınız bilgilerin doğruluğundan ve hesap bilgilerinizin güvenliğinden siz sorumlusunuz.</li>
+        <li>Hesabınız altında gerçekleşen tüm faaliyetlerden siz sorumlusunuz.</li>
+        <li>Hesabınızı istediğiniz zaman Uygulama içinden silebilirsiniz. Bu Şartları ihlal eden hesapları askıya alabilir veya kapatabiliriz.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Uygulamayı Kullanma Lisansı</h2>
+      <p>
+        Bu Şartlara tabi olmak kaydıyla, size; sahip olduğunuz veya kontrol ettiğiniz bir cihazda, kişisel ve
+        ticari olmayan kullanımınız için Uygulamayı indirip kullanmanız üzere sınırlı, kişisel, münhasır olmayan,
+        devredilemez ve geri alınabilir bir lisans veririz. Şunları yapamazsınız:
+      </p>
+      <ul>
+        <li>Uygulamanın herhangi bir bölümünü kopyalamak, değiştirmek, dağıtmak, satmak veya kiralamak;</li>
+        <li>yasaların izin verdiği durumlar dışında Uygulamayı tersine mühendislikle çözmek, kaynak kodunu çıkarmaya çalışmak;</li>
+        <li>Uygulamayı hukuka aykırı biçimde veya başkalarının haklarını ihlal edecek şekilde kullanmak;</li>
+        <li>Uygulamaya veya sistemlerine müdahale etmek, bunları aksatmak ya da yetkisiz erişim sağlamaya çalışmak.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Abonelikler, Ücretlendirme ve Yenileme</h2>
+      <p>
+        Uygulama, ek özellikler ve kullanım kredileri sunan isteğe bağlı ücretli abonelikler ("Vervalis Pro")
+        sunar. Tüm aboneliklere aşağıdaki koşullar uygulanır:
+      </p>
+      <ul>
+        <li><strong>Ücretlendirme.</strong> Ödeme, satın almanın onaylanmasıyla Apple App Store veya Google Play hesabınızdan tahsil edilir.</li>
+        <li><strong>Otomatik yenileme.</strong> Mevcut dönemin bitiminden en az 24 saat önce iptal etmediğiniz sürece abonelikler aynı dönem ve aynı fiyatla otomatik olarak yenilenir.</li>
+        <li><strong>Yönetme ve iptal.</strong> Aboneliğinizi istediğiniz zaman App Store veya Google Play hesap ayarlarınızdan yönetebilir veya iptal edebilirsiniz. İptal, mevcut faturalandırma döneminin sonunda yürürlüğe girer.</li>
+        <li><strong>Ücretsiz denemeler.</strong> Bir ücretsiz deneme sunulduğunda, abonelik satın aldığınızda denemenin kullanılmayan kısmı geçersiz olur. Bitmeden iptal edilmezse ücretsiz deneme ücretli aboneliğe dönüşür. Ücretsiz denemeler, ilgili uygulama mağazasının belirlediği şekilde kullanıcı başına bir adetle sınırlıdır.</li>
+        <li><strong>Fiyat değişiklikleri.</strong> Abonelik fiyatlarını değiştirebiliriz; değişiklikler sonraki dönemlere uygulanır ve gerektiğinde önceden bildirilir.</li>
+        <li><strong>İadeler.</strong> Satın almalar uygulama mağazaları tarafından yönetilir. İadeler, mümkün olduğu ölçüde, Apple App Store veya Google Play politikalarına ve geçerli mevzuata tabidir. Ödemeleri ayrıca biz işlemediğimiz için genellikle doğrudan iade yapamayız.</li>
+      </ul>
+      <div class="note">
+        Bir planla verilen kullanım kredileri belirli aralıklarla sıfırlanır ve aksini belirtmediğimiz sürece
+        dönemler arasında devretmez. Kredilerin parasal bir değeri yoktur ve nakde çevrilemez.
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Bitki Rehberliği ve AI Özellikleri — Sorumluluk Reddi</h2>
+      <p>
+        Vervalis; bitki tanıma, sağlık teşhisi, bakım programları ve AI tarafından üretilen rehberliği
+        <strong>yalnızca bilgilendirme amacıyla</strong> sunar. Bu özellikler otomatik modellere dayanır ve
+        hatalı veya eksik olabilir.
+      </p>
+      <ul>
+        <li>Bitki tanıma ve hastalık/zararlı tespiti birer tahmindir ve kesin kabul edilmemelidir.</li>
+        <li>Rehberlik; profesyonel bahçecilik, tarım, veterinerlik, tıbbi veya güvenlik tavsiyesi değildir.</li>
+        <li>Yalnızca Uygulamadaki bilgilere dayanarak hiçbir bitki, meyve veya ürünü tüketmeyin ve hiçbir uygulama ya da kimyasalı kullanmayın. Birçok bitki insanlar veya hayvanlar için zehirlidir. Daima bağımsız olarak doğrulayın ve gerektiğinde nitelikli bir uzmana danışın.</li>
+      </ul>
+      <p>Bitki rehberliğini kendi sorumluluğunuzda kullanırsınız ve bitkilerinizin bakımından yalnızca siz sorumlusunuz.</p>
+    </section>
+
+    <section>
+      <h2>6. İçeriğiniz</h2>
+      <p>
+        Uygulamaya gönderdiğiniz fotoğraf, not ve diğer içeriğin ("İçeriğiniz") mülkiyeti sizde kalır. İçeriğinizi
+        göndererek, yalnızca Uygulamanın özelliklerini işletmek ve size sunmak amacıyla — bunu işlemek üzere
+        fotoğraf ve mesajları
+        <a href="privacy-policy.html">Gizlilik Politikamızda</a> açıklandığı şekilde hizmet sağlayıcılarımıza
+        göndermek dahil — bunu barındırmamız, saklamamız, işlememiz ve iletmemiz için bize sınırlı bir lisans
+        verirsiniz. İçeriğinizi gönderme hakkına sahip olduğunuzdan ve içeriğin hiçbir yasayı ya da üçüncü taraf
+        hakkını ihlal etmediğinden emin olmaktan siz sorumlusunuz.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Kabul Edilebilir Kullanım</h2>
+      <p>Uygulamayı şu amaçlarla kullanmamayı kabul edersiniz:</p>
+      <ul>
+        <li>hukuka aykırı, zararlı veya hak ihlali oluşturan içerik yüklemek;</li>
+        <li>kullanım sınırlarını, kredi sistemini veya güvenlik önlemlerini aşmaya çalışmak;</li>
+        <li>Uygulamadan veri kazımak, toplamak veya toplu olarak çıkarmak;</li>
+        <li>sistemlerimize zarar verebilecek, onları devre dışı bırakabilecek veya diğer kullanıcıları etkileyebilecek şekilde kullanmak.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>8. Fikri Mülkiyet</h2>
+      <p>
+        Yazılımı, tasarımı, metinleri, grafikleri, logoları ve "Vervalis" adı ile markası dahil Uygulama, bize
+        veya lisans verenlerimize aittir ve fikri mülkiyet yasalarıyla korunur. Yukarıda verilen sınırlı lisans
+        dışında, bu Şartlar size herhangi bir hak devretmez.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Üçüncü Taraf Hizmetler</h2>
+      <p>
+        Uygulama, çalışabilmek için üçüncü taraf hizmetlere (uygulama mağazaları, bulut, AI ve abonelik
+        sağlayıcıları dahil) dayanır. Bu hizmetleri kullanımınız, onların kendi koşullarına ve politikalarına
+        tabi olabilir. Üçüncü taraf hizmetlerden sorumlu değiliz ve onları kontrol etmeyiz.
+      </p>
+    </section>
+
+    <section>
+      <h2>10. Sorumluluk Reddi</h2>
+      <p>
+        Uygulama, açık veya zımni hiçbir garanti olmaksızın <strong>"olduğu gibi"</strong> ve
+        <strong>"mevcut olduğu şekliyle"</strong> sunulur; ticarete elverişlilik, belirli bir amaca uygunluk,
+        doğruluk ve ihlal etmeme garantileri dahil. Uygulamanın kesintisiz veya hatasız olacağını ya da ondan
+        elde edilen sonuçların doğru veya güvenilir olacağını garanti etmeyiz.
+      </p>
+    </section>
+
+    <section>
+      <h2>11. Sorumluluğun Sınırlandırılması</h2>
+      <p>
+        Yasaların izin verdiği azami ölçüde, Vervalis ve geliştiricisi; Uygulamayı kullanmanızdan kaynaklanan
+        veya bununla ilgili dolaylı, arızi, özel, sonuç niteliğindeki ya da cezai zararlardan veya herhangi bir
+        veri, bitki, kâr ya da itibar kaybından sorumlu olmayacaktır. Sorumluluğun hariç tutulamadığı ölçüde,
+        toplam sorumluluğumuz, talebe yol açan olaydan önceki on iki ayda Uygulama için bize ödediğiniz tutarla
+        sınırlıdır. Bu Şartlardaki hiçbir hüküm, geçerli mevzuat uyarınca sınırlandırılamayan sorumluluğu
+        sınırlamaz.
+      </p>
+    </section>
+
+    <section>
+      <h2>12. Fesih</h2>
+      <p>
+        Uygulamayı kullanmayı istediğiniz zaman bırakabilir ve hesabınızı silebilirsiniz. Bu Şartları ihlal
+        etmeniz halinde ya da Uygulamayı veya diğer kullanıcıları korumak için gerekliyse erişiminizi askıya
+        alabilir veya sonlandırabiliriz. Niteliği gereği fesihten sonra da geçerli kalması gereken hükümler
+        (fikri mülkiyet, sorumluluk reddi ve sorumluluğun sınırlandırılması dahil) yürürlükte kalır.
+      </p>
+    </section>
+
+    <section>
+      <h2>13. Uygulamadaki ve Bu Şartlardaki Değişiklikler</h2>
+      <p>
+        Uygulamanın özelliklerini değiştirebilir veya durdurabilir ve bu Şartları zaman zaman güncelleyebiliriz.
+        Önemli değişiklikler Uygulama içinde bildirilir veya yukarıdaki tarih güncellenir. Bir güncellemeden
+        sonra Uygulamayı kullanmaya devam etmeniz, revize edilmiş Şartları kabul ettiğiniz anlamına gelir.
+      </p>
+    </section>
+
+    <section>
+      <h2>14. Geçerli Hukuk</h2>
+      <p>
+        Bu Şartlar, kanunlar ihtilafı ilkelerine bakılmaksızın Türkiye Cumhuriyeti yasalarına tabidir. İkamet
+        ettiğiniz ülkedeki emredici tüketici korumaları geçerliliğini korur.
+      </p>
+    </section>
+
+    <section>
+      <h2>15. Apple App Store</h2>
+      <p>
+        Uygulamayı Apple App Store'dan edindiyseniz, bu Şartların yalnızca sizinle Vervalis arasında olduğunu,
+        Apple ile olmadığını ve Apple'ın Uygulamadan veya içeriğinden sorumlu olmadığını kabul edersiniz. Apple'ın
+        Uygulama için bakım veya destek sağlama yükümlülüğü yoktur. Uygulamanın geçerli bir garantiye uymaması
+        durumunda Apple'ı bilgilendirebilirsiniz; Apple varsa satın alma bedelini iade edebilir ve yasaların izin
+        verdiği azami ölçüde başka bir garanti yükümlülüğü taşımaz. Apple ve iştirakleri bu Şartların üçüncü taraf
+        lehdarlarıdır ve Şartları size karşı uygulayabilir. ABD Hükümeti ambargosu uygulanan bir ülkede
+        bulunmadığınızı ve herhangi bir ABD Hükümeti kısıtlı taraflar listesinde yer almadığınızı beyan edersiniz.
+      </p>
+    </section>
+
+    <section>
+      <h2>16. İletişim</h2>
+      <p>
+        Bu Şartlarla ilgili her türlü soru için
+        <a href="mailto:legal@vervalis.com.tr">legal@vervalis.com.tr</a> adresinden bize ulaşın.
+      </p>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2026 Vervalis. All rights reserved.
+  </footer>
+
+</div>
+
+<script>
+  function switchLang(lang) {
+    document.getElementById('lang-en').classList.toggle('hidden', lang !== 'en');
+    document.getElementById('lang-tr').classList.toggle('hidden', lang !== 'tr');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+  }
+</script>
+
+</body>
+</html>

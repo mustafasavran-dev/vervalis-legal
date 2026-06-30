@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vervalis — Privacy Policy</title>
+  <style>
+    :root {
+      --green: #2D6A4F;
+      --green-soft: #52B788;
+      --bg: #FFFFFF;
+      --text: #1B1B1B;
+      --muted: #6B7280;
+      --line: #E5E7EB;
+      --rule: #1B1B1B;
+      --max: 760px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 56px 24px 96px;
+    }
+
+    /* Top bar */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 48px;
+    }
+    .brand {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--green);
+    }
+    .lang-toggle { display: flex; gap: 4px; }
+    .lang-btn {
+      padding: 5px 14px;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: all 0.15s ease;
+    }
+    .lang-btn:hover { border-color: var(--green-soft); color: var(--green); }
+    .lang-btn.active {
+      background: var(--green);
+      color: #fff;
+      border-color: var(--green);
+    }
+
+    /* Document head */
+    .doc-head { margin-bottom: 44px; }
+    .doc-head h1 {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 10px;
+    }
+    .doc-head .meta {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .doc-head .meta span { color: var(--text); font-weight: 600; }
+
+    .intro {
+      font-size: 16.5px;
+      color: #374151;
+      margin-bottom: 8px;
+    }
+
+    /* Sections */
+    section { margin-top: 40px; }
+    section > h2 {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--green);
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--green);
+      margin-bottom: 18px;
+    }
+    .sub {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 20px 0 6px;
+      color: var(--text);
+    }
+    p { margin-bottom: 14px; color: #374151; }
+    ul { padding-left: 20px; margin-bottom: 14px; }
+    li { margin-bottom: 8px; color: #374151; }
+    strong { color: var(--text); font-weight: 600; }
+    a { color: var(--green); text-decoration: none; border-bottom: 1px solid var(--green-soft); }
+    a:hover { color: var(--green-soft); }
+
+    /* Definition table for third parties */
+    .tbl {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 14px;
+      font-size: 14.5px;
+    }
+    .tbl th, .tbl td {
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+    .tbl th {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .tbl td:first-child { font-weight: 600; color: var(--text); white-space: nowrap; }
+
+    .note {
+      border-left: 3px solid var(--green);
+      background: #F6FBF8;
+      padding: 12px 16px;
+      margin: 16px 0;
+      font-size: 14.5px;
+      color: #374151;
+    }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .hidden { display: none; }
+
+    @media (max-width: 520px) {
+      .wrap { padding: 36px 18px 72px; }
+      .doc-head h1 { font-size: 26px; }
+      .tbl td:first-child { white-space: normal; }
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">VERVALIS</div>
+    <div class="lang-toggle">
+      <button class="lang-btn active" onclick="switchLang('en')" id="btn-en">EN</button>
+      <button class="lang-btn" onclick="switchLang('tr')" id="btn-tr">TR</button>
+    </div>
+  </div>
+
+  <!-- ==================== ENGLISH ==================== -->
+  <div id="lang-en">
+
+    <div class="doc-head">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: <span>June 9, 2026</span></p>
+    </div>
+
+    <p class="intro">
+      Vervalis ("Vervalis", "we", "our", or "us") provides a mobile application that helps you grow
+      and care for plants. This Privacy Policy explains what personal data we collect, how we use it,
+      the third parties that process it on our behalf, and the rights you have over it. By using
+      Vervalis, you agree to the practices described below.
+    </p>
+
+    <section>
+      <h2>1. Information We Collect</h2>
+
+      <p class="sub">Account information</p>
+      <ul>
+        <li>Email address, used for authentication and account recovery.</li>
+        <li>Display name, if you choose to provide one.</li>
+        <li>Authentication identifiers from third-party sign-in providers (e.g. Google or Apple), where used.</li>
+      </ul>
+
+      <p class="sub">Location and regional data</p>
+      <ul>
+        <li>Your country, climate zone, and hemisphere, used to tailor plant care guidance to your region and season.</li>
+        <li>Approximate coordinates, only if you grant device location access. You may instead set your location manually.</li>
+      </ul>
+
+      <p class="sub">Plant and garden data</p>
+      <ul>
+        <li>Plants you add, growth milestones, care logs, and notes.</li>
+        <li>Photographs you capture or upload for plant identification, health diagnosis, and growth tracking.</li>
+        <li>Messages you exchange with the in-app AI assistant.</li>
+        <li>Diagnosis results generated from your photos (identified species, health status, detected issues).</li>
+      </ul>
+
+      <p class="sub">Subscription and transaction data</p>
+      <ul>
+        <li>Your subscription status, plan, and purchase history, processed through our payments provider.</li>
+        <li>We do <strong>not</strong> collect or store your full payment card details; these are handled by the relevant app store and payment processor.</li>
+      </ul>
+
+      <p class="sub">Device and technical data</p>
+      <ul>
+        <li>A push notification token, if you enable notifications.</li>
+        <li>Device type and operating system, used for compatibility and diagnostics.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. How We Use Your Information</h2>
+      <ul>
+        <li><strong>Personalized plant care</strong> — generating region- and season-appropriate guidance based on your location and climate.</li>
+        <li><strong>Plant identification and health diagnosis</strong> — analyzing the photos you submit to identify species and detect diseases or pests.</li>
+        <li><strong>AI assistant</strong> — sending the relevant plant context with your messages so the assistant can return useful responses.</li>
+        <li><strong>Reminders and notifications</strong> — watering, fertilizing, and care reminders, and optional seasonal tips.</li>
+        <li><strong>Account and subscription management</strong> — authentication, profile, and entitlement to paid features.</li>
+        <li><strong>Service operation and improvement</strong> — maintaining reliability, security, and the quality of the app.</li>
+      </ul>
+      <div class="note">
+        We do not sell your personal data, and we do not use it for advertising.
+      </div>
+    </section>
+
+    <section>
+      <h2>3. AI Processing of Your Photos and Messages</h2>
+      <p>
+        When you ask the assistant a question or submit a plant photo, the relevant content is processed
+        on our servers and sent to specialized AI providers to produce a result:
+      </p>
+      <ul>
+        <li><strong>Plant identification and health detection</strong> — photos are sent to an image-processing provider for species recognition and disease/pest analysis.</li>
+        <li><strong>Explanations and chat responses</strong> — your message, photo, and limited plant context are sent to an AI provider to generate the written response.</li>
+      </ul>
+      <p>
+        These providers process the data to deliver the requested result. We send only what is needed
+        for the feature, and your account credentials and API keys are never exposed to these providers
+        or to your device.
+      </p>
+      <p>
+        We do not use your photos or messages to train our own models. These providers process your content
+        only to return the requested result and, under their applicable terms, do not use it to train their models.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Third-Party Service Providers</h2>
+      <p>We rely on the following processors to operate Vervalis. Each maintains its own privacy policy.</p>
+      <table class="tbl">
+        <thead>
+          <tr><th>Provider</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Cloud infrastructure &amp; database provider</td><td>Database, authentication, file storage, and server functions.</td></tr>
+          <tr><td>Image-processing provider</td><td>Plant identification and disease/health analysis from submitted photos.</td></tr>
+          <tr><td>AI provider</td><td>AI assistant responses and photo explanations.</td></tr>
+          <tr><td>Subscription management provider</td><td>Subscription management and purchase validation.</td></tr>
+          <tr><td>App stores (Apple / Google)</td><td>Payment processing for subscriptions.</td></tr>
+          <tr><td>Push notification provider</td><td>Delivery of push notifications.</td></tr>
+          <tr><td>Sign-in providers (Google / Apple)</td><td>Optional authentication methods.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>5. Data Storage and Security</h2>
+      <ul>
+        <li>All network traffic is encrypted in transit using HTTPS/TLS.</li>
+        <li>Passwords are hashed and are never stored in readable form.</li>
+        <li>Photographs are stored in private, per-account storage and are not shared with other users.</li>
+        <li>API keys and credentials for AI and third-party services are held as server-side secrets and never reach the app.</li>
+        <li>Some of your data is also cached locally on your device to support offline use; it syncs with our servers when you reconnect.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Permissions</h2>
+      <p class="sub">Location</p>
+      <p>
+        Vervalis requests location access only during setup to determine your climate zone. You may decline
+        and set your location manually. We do not track your location continuously or in the background.
+      </p>
+      <p class="sub">Camera and photo library</p>
+      <p>
+        Camera and photo access is used solely so you can photograph your plants for identification, diagnosis,
+        and growth tracking. You control when a photo is captured or selected.
+      </p>
+      <p class="sub">Notifications</p>
+      <p>
+        Notification access is optional and is used for care reminders and, if enabled, seasonal tips. You can
+        revoke any of these permissions at any time in your device settings.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Data Retention</h2>
+      <p>
+        We retain your account and plant data for as long as your account remains active. Deleted plants may be
+        retained in a non-visible state for a limited period to support recovery and synchronization. You can delete
+        your account at any time from within the app; doing so removes your personal data from our systems, subject
+        to any retention required by law.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Your Rights</h2>
+      <ul>
+        <li><strong>Access</strong> — request a copy of the personal data we hold about you.</li>
+        <li><strong>Rectification</strong> — correct your profile information within the app.</li>
+        <li><strong>Erasure</strong> — delete your account and all associated data directly within the app, at any time, from your profile settings.</li>
+        <li><strong>Withdraw consent</strong> — revoke location, camera, or notification permissions through your device settings.</li>
+      </ul>
+      <p>
+        Depending on your jurisdiction (for example, under the GDPR or KVKK), you may have additional rights,
+        including the right to data portability and the right to lodge a complaint with a supervisory authority.
+        To exercise any right, contact us using the details below.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. International Transfers</h2>
+      <p>
+        Vervalis operates globally, and your data may be processed on servers located in the European Union, the
+        United States, or other regions where our service providers operate. Where required, we rely on appropriate
+        safeguards for such transfers.
+      </p>
+    </section>
+
+    <section>
+      <h2>10. Children's Privacy</h2>
+      <p>
+        Vervalis is not directed to children under 13, and we do not knowingly collect personal data from them.
+        If you believe a child has provided us with personal data, please contact us so that we can delete it.
+      </p>
+    </section>
+
+    <section>
+      <h2>11. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Material changes will be communicated within the app
+        or by updating the date above. Your continued use of Vervalis after an update constitutes acceptance of the
+        revised policy.
+      </p>
+    </section>
+
+    <section>
+      <h2>12. Contact</h2>
+      <p>
+        For any question about this policy or your personal data, contact us at
+        <a href="mailto:legal@vervalis.com.tr">legal@vervalis.com.tr</a>.
+      </p>
+    </section>
+
+  </div>
+
+  <!-- ==================== TURKISH ==================== -->
+  <div id="lang-tr" class="hidden">
+
+    <div class="doc-head">
+      <h1>Gizlilik Politikası</h1>
+      <p class="meta">Son güncelleme: <span>9 Haziran 2026</span></p>
+    </div>
+
+    <p class="intro">
+      Vervalis ("Vervalis", "biz"), bitki yetiştirmenize ve bakımını yapmanıza yardımcı olan bir mobil uygulama
+      sunar. Bu Gizlilik Politikası; hangi kişisel verileri topladığımızı, bunları nasıl kullandığımızı, bizim
+      adımıza işleyen üçüncü tarafları ve veriler üzerindeki haklarınızı açıklar. Vervalis'i kullanarak aşağıda
+      açıklanan uygulamaları kabul etmiş olursunuz.
+    </p>
+
+    <section>
+      <h2>1. Topladığımız Bilgiler</h2>
+
+      <p class="sub">Hesap bilgileri</p>
+      <ul>
+        <li>Kimlik doğrulama ve hesap kurtarma için kullanılan e-posta adresi.</li>
+        <li>İsteğe bağlı olarak sağladığınız görünen ad.</li>
+        <li>Kullanıldığında, üçüncü taraf giriş sağlayıcılarından (ör. Google veya Apple) gelen kimlik doğrulama tanımlayıcıları.</li>
+      </ul>
+
+      <p class="sub">Konum ve bölgesel veriler</p>
+      <ul>
+        <li>Bölgenize ve mevsime uygun bakım önerileri sunmak için kullanılan ülke, iklim bölgesi ve yarıküre bilgisi.</li>
+        <li>Yalnızca cihaz konumu erişimine izin verirseniz alınan yaklaşık koordinatlar. Bunun yerine konumunuzu manuel olarak da belirleyebilirsiniz.</li>
+      </ul>
+
+      <p class="sub">Bitki ve bahçe verileri</p>
+      <ul>
+        <li>Eklediğiniz bitkiler, büyüme aşamaları, bakım kayıtları ve notlar.</li>
+        <li>Bitki tanıma, sağlık teşhisi ve büyüme takibi için çektiğiniz veya yüklediğiniz fotoğraflar.</li>
+        <li>Uygulama içi AI asistanı ile yaptığınız yazışmalar.</li>
+        <li>Fotoğraflarınızdan üretilen teşhis sonuçları (tanımlanan tür, sağlık durumu, tespit edilen sorunlar).</li>
+      </ul>
+
+      <p class="sub">Abonelik ve işlem verileri</p>
+      <ul>
+        <li>Ödeme sağlayıcımız aracılığıyla işlenen abonelik durumunuz, planınız ve satın alma geçmişiniz.</li>
+        <li>Tam ödeme kartı bilgilerinizi <strong>toplamaz veya saklamayız</strong>; bunlar ilgili uygulama mağazası ve ödeme işlemcisi tarafından yönetilir.</li>
+      </ul>
+
+      <p class="sub">Cihaz ve teknik veriler</p>
+      <ul>
+        <li>Bildirimleri etkinleştirmeniz halinde bir push bildirim token'ı.</li>
+        <li>Uyumluluk ve tanılama için cihaz türü ve işletim sistemi.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Bilgilerinizi Nasıl Kullanıyoruz</h2>
+      <ul>
+        <li><strong>Kişiselleştirilmiş bitki bakımı</strong> — konum ve ikliminize göre bölgeye ve mevsime uygun rehberlik üretmek.</li>
+        <li><strong>Bitki tanıma ve sağlık teşhisi</strong> — gönderdiğiniz fotoğrafları analiz ederek türü belirlemek ve hastalık veya zararlıları tespit etmek.</li>
+        <li><strong>AI asistanı</strong> — asistanın faydalı yanıtlar verebilmesi için mesajlarınızla birlikte ilgili bitki bağlamını iletmek.</li>
+        <li><strong>Hatırlatmalar ve bildirimler</strong> — sulama, gübreleme ve bakım hatırlatmaları ile isteğe bağlı mevsimsel ipuçları.</li>
+        <li><strong>Hesap ve abonelik yönetimi</strong> — kimlik doğrulama, profil ve ücretli özelliklere erişim.</li>
+        <li><strong>Hizmetin işletilmesi ve geliştirilmesi</strong> — güvenilirliği, güvenliği ve uygulama kalitesini sürdürmek.</li>
+      </ul>
+      <div class="note">
+        Kişisel verilerinizi satmıyor ve reklam amacıyla kullanmıyoruz.
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Fotoğraf ve Mesajlarınızın AI ile İşlenmesi</h2>
+      <p>
+        Asistana bir soru sorduğunuzda veya bir bitki fotoğrafı gönderdiğinizde, ilgili içerik sunucularımızda
+        işlenir ve bir sonuç üretmek için uzman AI sağlayıcılarına gönderilir:
+      </p>
+      <ul>
+        <li><strong>Bitki tanıma ve sağlık tespiti</strong> — fotoğraflar, tür tanıma ve hastalık/zararlı analizi için bir görüntü işleme sağlayıcısına gönderilir.</li>
+        <li><strong>Açıklamalar ve sohbet yanıtları</strong> — yazılı yanıtı üretmek için mesajınız, fotoğrafınız ve sınırlı bitki bağlamı bir yapay zeka sağlayıcısına gönderilir.</li>
+      </ul>
+      <p>
+        Bu sağlayıcılar verileri yalnızca talep edilen sonucu sunmak için işler. Yalnızca ilgili özellik için
+        gereken bilgiyi göndeririz; hesap kimlik bilgileriniz ve API anahtarlarınız bu sağlayıcılara veya
+        cihazınıza asla açılmaz.
+      </p>
+      <p>
+        Fotoğraflarınızı veya mesajlarınızı kendi yapay zeka modellerimizi eğitmek için kullanmayız. Bu
+        sağlayıcılar içeriğinizi yalnızca talep ettiğiniz sonucu döndürmek için işler ve geçerli koşulları
+        kapsamında bunu kendi modellerini eğitmek amacıyla kullanmaz.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Üçüncü Taraf Hizmet Sağlayıcılar</h2>
+      <p>Vervalis'i işletmek için aşağıdaki sağlayıcılara başvuruyoruz. Her birinin kendi gizlilik politikası vardır.</p>
+      <table class="tbl">
+        <thead>
+          <tr><th>Sağlayıcı</th><th>Amaç</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Bulut altyapısı ve veritabanı sağlayıcısı</td><td>Veritabanı, kimlik doğrulama, dosya depolama ve sunucu fonksiyonları.</td></tr>
+          <tr><td>Görüntü işleme sağlayıcısı</td><td>Gönderilen fotoğraflardan bitki tanıma ve hastalık/sağlık analizi.</td></tr>
+          <tr><td>Yapay zeka sağlayıcısı</td><td>AI asistanı yanıtları ve fotoğraf açıklamaları.</td></tr>
+          <tr><td>Abonelik yönetimi sağlayıcısı</td><td>Abonelik yönetimi ve satın alma doğrulama.</td></tr>
+          <tr><td>Uygulama mağazaları (Apple / Google)</td><td>Abonelikler için ödeme işleme.</td></tr>
+          <tr><td>Push bildirim sağlayıcısı</td><td>Push bildirimlerinin gönderimi.</td></tr>
+          <tr><td>Giriş sağlayıcıları (Google / Apple)</td><td>İsteğe bağlı kimlik doğrulama yöntemleri.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>5. Veri Depolama ve Güvenlik</h2>
+      <ul>
+        <li>Tüm ağ trafiği HTTPS/TLS ile şifrelenerek iletilir.</li>
+        <li>Şifreler hash'lenir ve asla okunabilir biçimde saklanmaz.</li>
+        <li>Fotoğraflar özel, hesaba özgü depolama alanında tutulur ve diğer kullanıcılarla paylaşılmaz.</li>
+        <li>AI ve üçüncü taraf hizmetlere ait API anahtarları ve kimlik bilgileri sunucu tarafında gizli tutulur ve uygulamaya ulaşmaz.</li>
+        <li>Çevrimdışı kullanımı desteklemek için bazı verileriniz cihazınızda yerel olarak da önbelleğe alınır ve tekrar bağlandığınızda sunucularımızla senkronize edilir.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. İzinler</h2>
+      <p class="sub">Konum</p>
+      <p>
+        Vervalis, iklim bölgenizi belirlemek için konum erişimini yalnızca kurulum sırasında ister. Reddedip
+        konumunuzu manuel olarak belirleyebilirsiniz. Konumunuzu sürekli ya da arka planda takip etmeyiz.
+      </p>
+      <p class="sub">Kamera ve fotoğraf kütüphanesi</p>
+      <p>
+        Kamera ve fotoğraf erişimi yalnızca bitkilerinizi tanıma, teşhis ve büyüme takibi için fotoğraflamanıza
+        olanak sağlamak amacıyla kullanılır. Bir fotoğrafın ne zaman çekileceğini veya seçileceğini siz kontrol edersiniz.
+      </p>
+      <p class="sub">Bildirimler</p>
+      <p>
+        Bildirim erişimi isteğe bağlıdır ve bakım hatırlatmaları ile etkinleştirilirse mevsimsel ipuçları için
+        kullanılır. Bu izinlerin herhangi birini cihaz ayarlarınızdan istediğiniz zaman geri alabilirsiniz.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Veri Saklama</h2>
+      <p>
+        Hesabınız etkin kaldığı sürece hesap ve bitki verilerinizi saklarız. Silinen bitkiler, kurtarma ve
+        senkronizasyonu desteklemek için sınırlı bir süre görünmez durumda tutulabilir. Hesabınızı istediğiniz zaman
+        uygulama içinden silebilirsiniz; bu işlem, yasal saklama yükümlülükleri saklı kalmak kaydıyla kişisel
+        verilerinizi sistemlerimizden kaldırır.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Haklarınız</h2>
+      <ul>
+        <li><strong>Erişim</strong> — hakkınızda tuttuğumuz kişisel verilerin bir kopyasını talep edebilirsiniz.</li>
+        <li><strong>Düzeltme</strong> — profil bilgilerinizi uygulama içinden düzeltebilirsiniz.</li>
+        <li><strong>Silme</strong> — hesabınızı ve ilişkili tüm verileri istediğiniz zaman uygulama içinden, profil ayarlarından silebilirsiniz.</li>
+        <li><strong>Onayı geri çekme</strong> — konum, kamera veya bildirim izinlerini cihaz ayarlarınızdan iptal edebilirsiniz.</li>
+      </ul>
+      <p>
+        Bulunduğunuz yargı bölgesine bağlı olarak (örneğin GDPR veya KVKK kapsamında), veri taşınabilirliği ve bir
+        denetim makamına şikâyette bulunma hakkı dahil ek haklarınız olabilir. Herhangi bir hakkınızı kullanmak için
+        aşağıdaki bilgilerden bize ulaşın.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Uluslararası Aktarımlar</h2>
+      <p>
+        Vervalis küresel olarak çalışır ve verileriniz Avrupa Birliği, Amerika Birleşik Devletleri veya hizmet
+        sağlayıcılarımızın faaliyet gösterdiği diğer bölgelerdeki sunucularda işlenebilir. Gerektiğinde, bu tür
+        aktarımlar için uygun güvenceler uygularız.
+      </p>
+    </section>
+
+    <section>
+      <h2>10. Çocukların Gizliliği</h2>
+      <p>
+        Vervalis 13 yaşın altındaki çocuklara yönelik değildir ve bu çocuklardan bilerek kişisel veri toplamayız.
+        Bir çocuğun bize kişisel veri sağladığını düşünüyorsanız, silebilmemiz için lütfen bizimle iletişime geçin.
+      </p>
+    </section>
+
+    <section>
+      <h2>11. Bu Politikadaki Değişiklikler</h2>
+      <p>
+        Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Önemli değişiklikler uygulama içinde bildirilir
+        veya yukarıdaki tarih güncellenir. Bir güncellemeden sonra Vervalis'i kullanmaya devam etmeniz, revize
+        edilmiş politikayı kabul ettiğiniz anlamına gelir.
+      </p>
+    </section>
+
+    <section>
+      <h2>12. İletişim</h2>
+      <p>
+        Bu politika veya kişisel verileriniz hakkındaki her türlü soru için
+        <a href="mailto:legal@vervalis.com.tr">legal@vervalis.com.tr</a> adresinden bize ulaşın.
+      </p>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2026 Vervalis. All rights reserved.
+  </footer>
+
+</div>
+
+<script>
+  function switchLang(lang) {
+    document.getElementById('lang-en').classList.toggle('hidden', lang !== 'en');
+    document.getElementById('lang-tr').classList.toggle('hidden', lang !== 'tr');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+  }
+</script>
+
+</body>
+</html>
