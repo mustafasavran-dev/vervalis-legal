@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vervalis — Delete Your Account</title>
+  <style>
+    :root {
+      --green: #2D6A4F;
+      --green-soft: #52B788;
+      --bg: #FFFFFF;
+      --text: #1B1B1B;
+      --muted: #6B7280;
+      --line: #E5E7EB;
+      --max: 720px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.65; font-size: 16px;
+    }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 56px 24px 96px; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-bottom: 28px; border-bottom: 1px solid var(--line); margin-bottom: 44px;
+    }
+    .brand { font-size: 18px; font-weight: 700; letter-spacing: 0.02em; color: var(--green); }
+    .lang-toggle { display: flex; gap: 4px; }
+    .lang-btn {
+      padding: 5px 14px; border: 1px solid var(--line); background: transparent;
+      color: var(--muted); font-size: 13px; font-weight: 600; cursor: pointer; border-radius: 4px;
+    }
+    .lang-btn.active { background: var(--green); color: #fff; border-color: var(--green); }
+    h1 { font-size: 30px; font-weight: 700; margin-bottom: 12px; }
+    .intro { font-size: 16.5px; color: #374151; margin-bottom: 32px; }
+    section { margin-top: 32px; }
+    h2 {
+      font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--green); padding-bottom: 10px; border-bottom: 2px solid var(--green); margin-bottom: 16px;
+    }
+    p { margin-bottom: 14px; color: #374151; }
+    ol, ul { padding-left: 22px; margin-bottom: 14px; }
+    li { margin-bottom: 8px; color: #374151; }
+    strong { color: var(--text); }
+    a { color: var(--green); text-decoration: none; border-bottom: 1px solid var(--green-soft); }
+    .box {
+      background: #F6FBF8; border-left: 3px solid var(--green);
+      padding: 16px 20px; margin: 12px 0; font-size: 15.5px; color: #374151;
+    }
+    footer {
+      margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line);
+      font-size: 13px; color: var(--muted);
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div class="brand">VERVALIS</div>
+    <div class="lang-toggle">
+      <button class="lang-btn active" onclick="switchLang('en')" id="btn-en">EN</button>
+      <button class="lang-btn" onclick="switchLang('tr')" id="btn-tr">TR</button>
+    </div>
+  </div>
+
+  <!-- EN -->
+  <div id="lang-en">
+    <h1>Delete Your Account</h1>
+    <p class="intro">This page explains how to delete your <strong>Vervalis</strong> account and the data associated with it.</p>
+
+    <section>
+      <h2>Delete In-App (fastest)</h2>
+      <ol>
+        <li>Open the <strong>Vervalis</strong> app.</li>
+        <li>Go to the <strong>Profile</strong> tab.</li>
+        <li>Tap <strong>Delete Account</strong> and confirm.</li>
+      </ol>
+      <p>Your account and personal data are removed from our systems immediately.</p>
+    </section>
+
+    <section>
+      <h2>Or Request by Email</h2>
+      <p>If you can't access the app, email us from your registered address and we'll delete your account for you:</p>
+      <div class="box">Email: <a href="mailto:legal@vervalis.com.tr">legal@vervalis.com.tr</a> — subject: "Delete my account"</div>
+    </section>
+
+    <section>
+      <h2>What Is Deleted</h2>
+      <p>Deleting your account permanently removes:</p>
+      <ul>
+        <li>Your profile and email address</li>
+        <li>Your plants, growth milestones, care logs, and notes</li>
+        <li>Photos you uploaded</li>
+        <li>Your messages with the AI assistant and diagnosis results</li>
+      </ul>
+      <p>
+        <strong>Retention:</strong> Data is removed from our active systems right away. Residual copies in encrypted
+        backups are purged within 30 days. Limited records (e.g., transaction/subscription records) may be retained
+        only where required by law. Subscriptions are managed by the App Store / Google Play — cancel there separately
+        to stop billing.
+      </p>
+    </section>
+
+    <section>
+      <h2>More</h2>
+      <p><a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="support.html">Support</a></p>
+    </section>
+  </div>
+
+  <!-- TR -->
+  <div id="lang-tr" class="hidden">
+    <h1>Hesabını Sil</h1>
+    <p class="intro">Bu sayfa, <strong>Vervalis</strong> hesabını ve ilişkili verilerini nasıl sileceğini açıklar.</p>
+
+    <section>
+      <h2>Uygulama İçinden Sil (en hızlı)</h2>
+      <ol>
+        <li><strong>Vervalis</strong> uygulamasını aç.</li>
+        <li><strong>Profil</strong> sekmesine git.</li>
+        <li><strong>Hesabı Sil</strong>'e dokun ve onayla.</li>
+      </ol>
+      <p>Hesabın ve kişisel verilerin sistemlerimizden anında kaldırılır.</p>
+    </section>
+
+    <section>
+      <h2>Ya da E-posta ile Talep Et</h2>
+      <p>Uygulamaya erişemiyorsan, kayıtlı adresinden bize yaz, hesabını biz silelim:</p>
+      <div class="box">E-posta: <a href="mailto:legal@vervalis.com.tr">legal@vervalis.com.tr</a> — konu: "Hesabımı sil"</div>
+    </section>
+
+    <section>
+      <h2>Neler Silinir</h2>
+      <p>Hesabını silmek şunları kalıcı olarak kaldırır:</p>
+      <ul>
+        <li>Profilin ve e-posta adresin</li>
+        <li>Bitkilerin, büyüme aşamaların, bakım kayıtların ve notların</li>
+        <li>Yüklediğin fotoğraflar</li>
+        <li>AI asistanıyla mesajların ve teşhis sonuçların</li>
+      </ul>
+      <p>
+        <strong>Saklama:</strong> Veriler aktif sistemlerimizden hemen kaldırılır. Şifreli yedeklerdeki artık kopyalar
+        30 gün içinde temizlenir. Sınırlı kayıtlar (ör. işlem/abonelik kayıtları) yalnızca yasal olarak gerekliyse
+        saklanabilir. Abonelikler App Store / Google Play tarafından yönetilir — faturalandırmayı durdurmak için orayı
+        ayrıca iptal et.
+      </p>
+    </section>
+
+    <section>
+      <h2>Diğer</h2>
+      <p><a href="privacy-policy.html">Gizlilik Politikası</a> &nbsp;·&nbsp; <a href="support.html">Destek</a></p>
+    </section>
+  </div>
+
+  <footer>&copy; 2026 Vervalis. All rights reserved.</footer>
+</div>
+
+<script>
+  function switchLang(lang) {
+    document.getElementById('lang-en').classList.toggle('hidden', lang !== 'en');
+    document.getElementById('lang-tr').classList.toggle('hidden', lang !== 'tr');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+  }
+</script>
+</body>
+</html>
